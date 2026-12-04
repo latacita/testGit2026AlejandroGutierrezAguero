@@ -6,3 +6,15 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+10      edit
+11      git stash + git checkout master
+12      git push -u origin DatosPersonales
+13      edit                                Las primera de las fusiones de DatosPersonales o Herramientas en master
+                                            podría ser por fast-forward porque master no ha recibido
+                                            nuevos commits, es decir, el último commit de master es del que salen dichas ramas,
+                                            por lo que bastaría con mover el puntero de la rama.
+                                            Sin embargo, la segunda de las fusiones si que tendría que ser recusiva porque tras
+                                            la primera fusión, main si que ha avanzado, es decir, ha recibido algún nuevo commit
+                                            no contenido en la segunda rama a fusionar, por lo que es necesario generar un nuevo
+                                            commit de merge.
+14      add + commit
