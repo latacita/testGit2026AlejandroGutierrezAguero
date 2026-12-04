@@ -1,11 +1,15 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Gutiérrez Agüero, Alejandro          %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+01      clone URL
+02      git checkout -b DatosPersonales
+03      edit
+04      edit
 05      add + commit
 06      checkout master
 07      git checkout -b Herramientas
