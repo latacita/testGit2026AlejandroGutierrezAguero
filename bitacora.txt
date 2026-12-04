@@ -11,3 +11,5 @@
 07      git checkout -b Herramientas
 08      crear fichero
 09      add + commit
+15      checkout Herramientas
+16      git stash pop + edit + add + commit
