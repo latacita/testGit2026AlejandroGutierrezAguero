@@ -35,3 +35,10 @@
 19      git merge DatosPersonales           Hay conflictos en la bitacora, se resuelven incluyendo y reordenando todos los pasos.
         add + commit
 20      edit + add + commit
+21      git tag FusionTerminada
+22      git push origin master              Error por fuera de sicnronía, hay nuevos commits en master en el remoto.
+        git pull origin master              Hay conflictos en datosPersonales.txt, se admiten los cambios locales.
+        add + commit
+        git push origin master
+        git push origin FusionTerminada
+23      edit + add + commit + git push origin master
