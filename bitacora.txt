@@ -6,3 +6,8 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+05      add + commit
+06      checkout master
+07      git checkout -b Herramientas
+08      crear fichero
+09      add + commit
