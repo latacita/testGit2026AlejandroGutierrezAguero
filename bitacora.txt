@@ -29,3 +29,9 @@
 14      add + commit
 15      checkout Herramientas
 16      git stash pop + edit + add + commit
+17      checkout master
+18      git merge Herramientas              Hay conflictos en la bitacora, se resuelven incluyendo y reordenando todos los pasos.
+        add + commit
+19      git merge DatosPersonales           Hay conflictos en la bitacora, se resuelven incluyendo y reordenando todos los pasos.
+        add + commit
+20      edit + add + commit
