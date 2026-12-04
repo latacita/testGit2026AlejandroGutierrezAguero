@@ -6,6 +6,11 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+05      add + commit
+06      checkout master
+07      git checkout -b Herramientas
+08      crear fichero
+09      add + commit
 10      edit
 11      git stash + git checkout master
 12      git push -u origin DatosPersonales
@@ -18,3 +23,5 @@
                                             no contenido en la segunda rama a fusionar, por lo que es necesario generar un nuevo
                                             commit de merge.
 14      add + commit
+15      checkout Herramientas
+16      git stash pop + edit + add + commit
